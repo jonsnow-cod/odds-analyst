@@ -1,0 +1,14 @@
+# Secrets — never commit real keys
+.streamlit/secrets.toml
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Replit
+.upm/
+.config/
+.cache/
